@@ -1,0 +1,8 @@
+[package]
+name = "cylinder-seam-repro"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+solidcore-step = { git = "https://github.com/tangency-labs/solidcore", rev = "b71f0220e" }
+solidcore-ops = { git = "https://github.com/tangency-labs/solidcore", rev = "b71f0220e" }
